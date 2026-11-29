@@ -462,6 +462,14 @@
       "published_at": "2026-11-28T21:57:51.411961+00:00",
       "status": "published",
       "video_id": "6b6bbf2971fc610f2794295281144bc49239db1e7c4906e7a1c1dfedbe7c4e22"
+    },
+    "2026-11-23-slot-1": {
+      "claimed_at": "2026-11-29T21:53:31.201341+00:00",
+      "filename": "Gruyeres.mp4",
+      "publication_id": "18175285573460973",
+      "published_at": "2026-11-29T21:54:03.723785+00:00",
+      "status": "published",
+      "video_id": "4e3d7791cab4a7977c090af1e136420f85e3fc94241febfe3c7c0bf3e963815e"
     }
   },
   "system": {
@@ -740,6 +748,27 @@
       "scheduled_slot": "2026-11-13-slot-2",
       "status": "completed",
       "video_id": "4afe8212d3bd21d6af652f55a21152b8da6cb0a423467a36351541d3d874b177"
+    },
+    "4e3d7791cab4a7977c090af1e136420f85e3fc94241febfe3c7c0bf3e963815e": {
+      "attempts": 1,
+      "caption": "Driving through a breathtaking mountain landscape framed by towering cliffs and lush green hills. #mountains #roadtrip #nature #scenic #travel",
+      "caption_generation_succeeded": true,
+      "container_id": "18147327673611986",
+      "filename": "Gruyeres.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-11-29T21:53:31.201341+00:00",
+      "last_error": null,
+      "publication_id": "18175285573460973",
+      "published_at": "2026-11-29T21:54:03.723785+00:00",
+      "scheduled_at": "2026-11-23T11:30:00-05:00",
+      "scheduled_slot": "2026-11-23-slot-1",
+      "status": "completed",
+      "video_id": "4e3d7791cab4a7977c090af1e136420f85e3fc94241febfe3c7c0bf3e963815e"
     },
     "556654d4d9afd04762b5a8a7caf90bfbee93562fc7eb6d55013a59dcfa4a2cdc": {
       "attempts": 1,
