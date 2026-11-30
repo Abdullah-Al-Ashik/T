@@ -470,6 +470,14 @@
       "published_at": "2026-11-29T21:54:03.723785+00:00",
       "status": "published",
       "video_id": "4e3d7791cab4a7977c090af1e136420f85e3fc94241febfe3c7c0bf3e963815e"
+    },
+    "2026-11-23-slot-2": {
+      "claimed_at": "2026-11-30T02:54:35.774523+00:00",
+      "filename": "Gstaad.mp4",
+      "publication_id": "18131119120975062",
+      "published_at": "2026-11-30T02:55:16.282408+00:00",
+      "status": "published",
+      "video_id": "f9fe3e5a0fadd9b863a0aaedc4aef01dfb19c5fb2979ddfea407a0ca93d6f5e1"
     }
   },
   "system": {
@@ -1690,6 +1698,27 @@
       "scheduled_slot": "2026-11-01-slot-1",
       "status": "completed",
       "video_id": "f3496b5bdf088abbd64b1b6420e41ddc6bb3f0006bdf9e961bb6a527f1d74510"
+    },
+    "f9fe3e5a0fadd9b863a0aaedc4aef01dfb19c5fb2979ddfea407a0ca93d6f5e1": {
+      "attempts": 1,
+      "caption": "Traveling through stunning alpine landscapes in luxury, from panoramic train views to scenic lakeside chalets. #trainjourney #alps #travel #luxurytravel #scenicviews",
+      "caption_generation_succeeded": true,
+      "container_id": "18147344221611986",
+      "filename": "Gstaad.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-11-30T02:54:35.774523+00:00",
+      "last_error": null,
+      "publication_id": "18131119120975062",
+      "published_at": "2026-11-30T02:55:16.282408+00:00",
+      "scheduled_at": "2026-11-23T19:30:00-05:00",
+      "scheduled_slot": "2026-11-23-slot-2",
+      "status": "completed",
+      "video_id": "f9fe3e5a0fadd9b863a0aaedc4aef01dfb19c5fb2979ddfea407a0ca93d6f5e1"
     },
     "ffa3bd51b4c84b4bd34ea72c98d7ff4a238a974702c1239090851a3f7a139825": {
       "attempts": 1,
