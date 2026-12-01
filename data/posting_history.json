@@ -486,6 +486,14 @@
       "published_at": "2026-12-01T07:08:37.111371+00:00",
       "status": "published",
       "video_id": "0bbb01202beb01b260e53c2de219c925725564ee64876f409a2e0f11ed9b9948"
+    },
+    "2026-11-24-slot-2": {
+      "claimed_at": "2026-12-01T16:19:44.898070+00:00",
+      "filename": "IlanzSurselva.mp4",
+      "publication_id": "18188208649426765",
+      "published_at": "2026-12-01T16:20:27.784535+00:00",
+      "status": "published",
+      "video_id": "8ec5bbb5dcfe35652e74193fbfa2a07382bcc25d02027aade10371287d036da3"
     }
   },
   "system": {
@@ -1184,6 +1192,27 @@
       "scheduled_slot": "2026-11-05-slot-2",
       "status": "completed",
       "video_id": "8c991ff5ffa310a5e91222ee60fac029059111a464e21864ec8678584cf3d406"
+    },
+    "8ec5bbb5dcfe35652e74193fbfa2a07382bcc25d02027aade10371287d036da3": {
+      "attempts": 1,
+      "caption": "Nothing beats waking up to panoramic mountain views and endless green valleys. Where is your favorite peaceful escape? #mountains #nature #landscape #travel #alpine",
+      "caption_generation_succeeded": true,
+      "container_id": "18147494863611986",
+      "filename": "IlanzSurselva.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-01T16:19:44.898070+00:00",
+      "last_error": null,
+      "publication_id": "18188208649426765",
+      "published_at": "2026-12-01T16:20:27.784535+00:00",
+      "scheduled_at": "2026-11-24T14:30:00-05:00",
+      "scheduled_slot": "2026-11-24-slot-2",
+      "status": "completed",
+      "video_id": "8ec5bbb5dcfe35652e74193fbfa2a07382bcc25d02027aade10371287d036da3"
     },
     "9403d03137b7805d01298ab36cc0765cce115e3e8bd8786d2546db0b4381700f": {
       "attempts": 1,
