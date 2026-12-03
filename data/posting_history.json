@@ -510,6 +510,14 @@
       "published_at": "2026-12-02T15:54:03.613023+00:00",
       "status": "published",
       "video_id": "2352c5304da36090d59c46b81f8d21c2189db12409341dde0ac778dc7380e7c1"
+    },
+    "2026-11-26-slot-1": {
+      "claimed_at": "2026-12-03T15:24:02.355191+00:00",
+      "filename": "Jungfraujoch.mp4",
+      "publication_id": "18105951446376443",
+      "published_at": "2026-12-03T15:24:43.939364+00:00",
+      "status": "published",
+      "video_id": "a3dae0b65b09396d260b6b0c225e806c16ba297326844978aa7d243deb2195b9"
     }
   },
   "system": {
@@ -1376,6 +1384,27 @@
       "scheduled_slot": "2026-11-16-slot-2",
       "status": "completed",
       "video_id": "a29d51ecef71e91c4681ff5f6c7a870f5b81f052f323d72e8364dd6efd4579a5"
+    },
+    "a3dae0b65b09396d260b6b0c225e806c16ba297326844978aa7d243deb2195b9": {
+      "attempts": 1,
+      "caption": "Exploring breathtaking alpine valleys, crystal-clear rivers, and towering mountain peaks. #nature #mountains #river #landscape #travel",
+      "caption_generation_succeeded": true,
+      "container_id": "18147661840611986",
+      "filename": "Jungfraujoch.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-03T15:24:02.355191+00:00",
+      "last_error": null,
+      "publication_id": "18105951446376443",
+      "published_at": "2026-12-03T15:24:43.939364+00:00",
+      "scheduled_at": "2026-11-26T11:00:00-05:00",
+      "scheduled_slot": "2026-11-26-slot-1",
+      "status": "completed",
+      "video_id": "a3dae0b65b09396d260b6b0c225e806c16ba297326844978aa7d243deb2195b9"
     },
     "a7047a8c2b80a4afa3ea21533d077d97c67b32357da024e1abb38085f541628b": {
       "attempts": 1,
