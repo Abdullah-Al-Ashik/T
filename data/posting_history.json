@@ -518,6 +518,14 @@
       "published_at": "2026-12-03T15:24:43.939364+00:00",
       "status": "published",
       "video_id": "a3dae0b65b09396d260b6b0c225e806c16ba297326844978aa7d243deb2195b9"
+    },
+    "2026-11-26-slot-2": {
+      "claimed_at": "2026-12-03T22:14:38.727966+00:00",
+      "filename": "Kandersteg.mp4",
+      "publication_id": "18133160734870896",
+      "published_at": "2026-12-03T22:15:10.725328+00:00",
+      "status": "published",
+      "video_id": "4deb4e682a8ebce136023198cee9ab31f5c22836a32c4a3b7e525f9099daba9c"
     }
   },
   "system": {
@@ -838,6 +846,27 @@
       "scheduled_slot": "2026-11-13-slot-2",
       "status": "completed",
       "video_id": "4afe8212d3bd21d6af652f55a21152b8da6cb0a423467a36351541d3d874b177"
+    },
+    "4deb4e682a8ebce136023198cee9ab31f5c22836a32c4a3b7e525f9099daba9c": {
+      "attempts": 1,
+      "caption": "Nothing beats a bench with a view like this. Who would you sit here with? #mountains #hiking #nature #travel #alps",
+      "caption_generation_succeeded": true,
+      "container_id": "18147690994611986",
+      "filename": "Kandersteg.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-03T22:14:38.727966+00:00",
+      "last_error": null,
+      "publication_id": "18133160734870896",
+      "published_at": "2026-12-03T22:15:10.725328+00:00",
+      "scheduled_at": "2026-11-26T15:30:00-05:00",
+      "scheduled_slot": "2026-11-26-slot-2",
+      "status": "completed",
+      "video_id": "4deb4e682a8ebce136023198cee9ab31f5c22836a32c4a3b7e525f9099daba9c"
     },
     "4e3d7791cab4a7977c090af1e136420f85e3fc94241febfe3c7c0bf3e963815e": {
       "attempts": 1,
