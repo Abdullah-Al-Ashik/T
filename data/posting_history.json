@@ -534,6 +534,14 @@
       "published_at": "2026-12-04T08:48:40.319319+00:00",
       "status": "published",
       "video_id": "56174e4cd0beb1234e5cb04a675b9d52706af6e6bec105e8f042a413f2315cc2"
+    },
+    "2026-11-27-slot-2": {
+      "claimed_at": "2026-12-04T10:24:46.471019+00:00",
+      "filename": "Klosters.mp4",
+      "publication_id": "17932507566186604",
+      "published_at": "2026-12-04T10:25:19.688229+00:00",
+      "status": "published",
+      "video_id": "df30a4e26bee1368efca8dab64ae3d944b0aa1c462d842b290823078a66d7da3"
     }
   },
   "system": {
@@ -1817,6 +1825,27 @@
       "scheduled_slot": "2026-11-02-slot-1",
       "status": "completed",
       "video_id": "dd3073057219d2a852c7091f1163bda7e2066d0c0cbec99277477e0bb746b155"
+    },
+    "df30a4e26bee1368efca8dab64ae3d944b0aa1c462d842b290823078a66d7da3": {
+      "attempts": 1,
+      "caption": "Nothing quite matches the peaceful charm of walking down this alpine path with dramatic waterfalls and snowy peaks in the distance. #switzerland #alps #waterfall #travel #nature",
+      "caption_generation_succeeded": true,
+      "container_id": "18147732697611986",
+      "filename": "Klosters.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-04T10:24:46.471019+00:00",
+      "last_error": null,
+      "publication_id": "17932507566186604",
+      "published_at": "2026-12-04T10:25:19.688229+00:00",
+      "scheduled_at": "2026-11-27T17:00:00-05:00",
+      "scheduled_slot": "2026-11-27-slot-2",
+      "status": "completed",
+      "video_id": "df30a4e26bee1368efca8dab64ae3d944b0aa1c462d842b290823078a66d7da3"
     },
     "ee425fb48b1644f453fe8b0886babcf7029f470fa7f36098070d968bc889b048": {
       "attempts": 1,
