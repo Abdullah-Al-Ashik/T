@@ -542,6 +542,14 @@
       "published_at": "2026-12-04T10:25:19.688229+00:00",
       "status": "published",
       "video_id": "df30a4e26bee1368efca8dab64ae3d944b0aa1c462d842b290823078a66d7da3"
+    },
+    "2026-11-28-slot-1": {
+      "claimed_at": "2026-12-04T21:32:47.701221+00:00",
+      "filename": "Laax.mp4",
+      "publication_id": "17941241298408474",
+      "published_at": "2026-12-04T21:34:24.335643+00:00",
+      "status": "published",
+      "video_id": "8cc4b24a9ebea10e349e781fe249f4bb1703e75c27a45afebf69d1fd323a6f37"
     }
   },
   "system": {
@@ -1303,6 +1311,27 @@
       "scheduled_slot": "2026-11-05-slot-2",
       "status": "completed",
       "video_id": "8c991ff5ffa310a5e91222ee60fac029059111a464e21864ec8678584cf3d406"
+    },
+    "8cc4b24a9ebea10e349e781fe249f4bb1703e75c27a45afebf69d1fd323a6f37": {
+      "attempts": 1,
+      "caption": "A breathtaking alpine view with a cascading waterfall rushing down the cliffside, framed by vibrant green pastures and a quaint mountain cottage. #waterfall #mountains #nature #landscape #alps",
+      "caption_generation_succeeded": true,
+      "container_id": "18147783370611986",
+      "filename": "Laax.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-04T21:32:47.701221+00:00",
+      "last_error": null,
+      "publication_id": "17941241298408474",
+      "published_at": "2026-12-04T21:34:24.335643+00:00",
+      "scheduled_at": "2026-11-28T10:00:00-05:00",
+      "scheduled_slot": "2026-11-28-slot-1",
+      "status": "completed",
+      "video_id": "8cc4b24a9ebea10e349e781fe249f4bb1703e75c27a45afebf69d1fd323a6f37"
     },
     "8ec5bbb5dcfe35652e74193fbfa2a07382bcc25d02027aade10371287d036da3": {
       "attempts": 1,
