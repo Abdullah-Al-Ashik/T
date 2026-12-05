@@ -550,6 +550,14 @@
       "published_at": "2026-12-04T21:34:24.335643+00:00",
       "status": "published",
       "video_id": "8cc4b24a9ebea10e349e781fe249f4bb1703e75c27a45afebf69d1fd323a6f37"
+    },
+    "2026-11-28-slot-2": {
+      "claimed_at": "2026-12-05T03:11:00.642279+00:00",
+      "filename": "LakeBrienz.mp4",
+      "publication_id": "18130407778921489",
+      "published_at": "2026-12-05T03:11:47.685514+00:00",
+      "status": "published",
+      "video_id": "ecf65f12d5d7611e25647dc7035eb61518b71e93910a39d75e3690060a662ea3"
     }
   },
   "system": {
@@ -1875,6 +1883,27 @@
       "scheduled_slot": "2026-11-27-slot-2",
       "status": "completed",
       "video_id": "df30a4e26bee1368efca8dab64ae3d944b0aa1c462d842b290823078a66d7da3"
+    },
+    "ecf65f12d5d7611e25647dc7035eb61518b71e93910a39d75e3690060a662ea3": {
+      "attempts": 1,
+      "caption": "A quiet, winding road leading down through lush green alpine meadows toward a misty mountain village. #alps #village #mountains #nature #travel",
+      "caption_generation_succeeded": true,
+      "container_id": "18147799186611986",
+      "filename": "LakeBrienz.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-05T03:11:00.642279+00:00",
+      "last_error": null,
+      "publication_id": "18130407778921489",
+      "published_at": "2026-12-05T03:11:47.685514+00:00",
+      "scheduled_at": "2026-11-28T19:00:00-05:00",
+      "scheduled_slot": "2026-11-28-slot-2",
+      "status": "completed",
+      "video_id": "ecf65f12d5d7611e25647dc7035eb61518b71e93910a39d75e3690060a662ea3"
     },
     "ee425fb48b1644f453fe8b0886babcf7029f470fa7f36098070d968bc889b048": {
       "attempts": 1,
