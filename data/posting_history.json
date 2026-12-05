@@ -558,6 +558,14 @@
       "published_at": "2026-12-05T03:11:47.685514+00:00",
       "status": "published",
       "video_id": "ecf65f12d5d7611e25647dc7035eb61518b71e93910a39d75e3690060a662ea3"
+    },
+    "2026-11-29-slot-1": {
+      "claimed_at": "2026-12-05T22:05:28.482824+00:00",
+      "filename": "LakeGeneva.mp4",
+      "publication_id": "18085737062340804",
+      "published_at": "2026-12-05T22:06:04.032426+00:00",
+      "status": "published",
+      "video_id": "1966480e2e1e85d9d0a8a8566a06853a87f51353dfbce8dbcbeb02e5a6245f34"
     }
   },
   "system": {
@@ -647,6 +655,27 @@
       "scheduled_slot": "2026-11-16-slot-1",
       "status": "completed",
       "video_id": "168dc3b642f692b9668e04a7e74c84af3410a5295ce60843096f16635da5cbdd"
+    },
+    "1966480e2e1e85d9d0a8a8566a06853a87f51353dfbce8dbcbeb02e5a6245f34": {
+      "attempts": 1,
+      "caption": "Wandering through alpine villages and scenic mountain roads in Switzerland. Which view is your favorite? #Switzerland #Alps #Travel #Nature #ScenicViews",
+      "caption_generation_succeeded": true,
+      "container_id": "18147871879611986",
+      "filename": "LakeGeneva.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-05T22:05:28.482824+00:00",
+      "last_error": null,
+      "publication_id": "18085737062340804",
+      "published_at": "2026-12-05T22:06:04.032426+00:00",
+      "scheduled_at": "2026-11-29T09:30:00-05:00",
+      "scheduled_slot": "2026-11-29-slot-1",
+      "status": "completed",
+      "video_id": "1966480e2e1e85d9d0a8a8566a06853a87f51353dfbce8dbcbeb02e5a6245f34"
     },
     "1a65819b7df196229a1c8d8e669d7d51402fa7dc3fa893326a19da3e670e8665": {
       "attempts": 1,
