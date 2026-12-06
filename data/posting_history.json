@@ -574,6 +574,14 @@
       "published_at": "2026-12-06T06:18:27.561663+00:00",
       "status": "published",
       "video_id": "eebbfbeb9492a19d4e5bbd4b2e16a3cf9e4a0e36d62b80e34520970c57a1641d"
+    },
+    "2026-11-30-slot-1": {
+      "claimed_at": "2026-12-06T22:00:24.894245+00:00",
+      "filename": "LakeMaggiore.mp4",
+      "publication_id": "17979040830173990",
+      "published_at": "2026-12-06T22:01:00.838792+00:00",
+      "status": "published",
+      "video_id": "f34e5c09cc72918af1e407c7075d5c8438d4ca4fcac448ab7d82bc2dd1a16a64"
     }
   },
   "system": {
@@ -2046,6 +2054,27 @@
       "scheduled_slot": "2026-11-01-slot-1",
       "status": "completed",
       "video_id": "f3496b5bdf088abbd64b1b6420e41ddc6bb3f0006bdf9e961bb6a527f1d74510"
+    },
+    "f34e5c09cc72918af1e407c7075d5c8438d4ca4fcac448ab7d82bc2dd1a16a64": {
+      "attempts": 1,
+      "caption": "A red train travels through the green valley beneath towering mountains on a clear day. #mountains #train #valley #nature #scenic",
+      "caption_generation_succeeded": true,
+      "container_id": "18147958387611986",
+      "filename": "LakeMaggiore.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-06T22:00:24.894245+00:00",
+      "last_error": null,
+      "publication_id": "17979040830173990",
+      "published_at": "2026-12-06T22:01:00.838792+00:00",
+      "scheduled_at": "2026-11-30T11:30:00-05:00",
+      "scheduled_slot": "2026-11-30-slot-1",
+      "status": "completed",
+      "video_id": "f34e5c09cc72918af1e407c7075d5c8438d4ca4fcac448ab7d82bc2dd1a16a64"
     },
     "f9fe3e5a0fadd9b863a0aaedc4aef01dfb19c5fb2979ddfea407a0ca93d6f5e1": {
       "attempts": 1,
