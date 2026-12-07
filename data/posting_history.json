@@ -582,6 +582,14 @@
       "published_at": "2026-12-06T22:01:00.838792+00:00",
       "status": "published",
       "video_id": "f34e5c09cc72918af1e407c7075d5c8438d4ca4fcac448ab7d82bc2dd1a16a64"
+    },
+    "2026-11-30-slot-2": {
+      "claimed_at": "2026-12-07T02:49:11.665569+00:00",
+      "filename": "LakeNeuchatel.mp4",
+      "publication_id": "18150425680583650",
+      "published_at": "2026-12-07T02:49:54.384173+00:00",
+      "status": "published",
+      "video_id": "5d7e247bab59ac4b820d0a890569e0cf5788eb2f441b1a121e8a9ca9e3a2bef7"
     }
   },
   "system": {
@@ -1070,6 +1078,27 @@
       "scheduled_slot": "2026-10-27-slot-1",
       "status": "completed",
       "video_id": "5c0c76e8969c3659222e24b9c5d59468bcd23fb266011261d5f605b0c29def1f"
+    },
+    "5d7e247bab59ac4b820d0a890569e0cf5788eb2f441b1a121e8a9ca9e3a2bef7": {
+      "attempts": 1,
+      "caption": "Nothing beats a peaceful morning grazing with a view like this. #nature #mountains #alpine #countryside #travel",
+      "caption_generation_succeeded": true,
+      "container_id": "18147971587611986",
+      "filename": "LakeNeuchatel.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-07T02:49:11.665569+00:00",
+      "last_error": null,
+      "publication_id": "18150425680583650",
+      "published_at": "2026-12-07T02:49:54.384173+00:00",
+      "scheduled_at": "2026-11-30T19:30:00-05:00",
+      "scheduled_slot": "2026-11-30-slot-2",
+      "status": "completed",
+      "video_id": "5d7e247bab59ac4b820d0a890569e0cf5788eb2f441b1a121e8a9ca9e3a2bef7"
     },
     "61614d6195002e9ba146236156aefbfecb2a8d739d6c5ba82a84a6659b799a70": {
       "attempts": 1,
