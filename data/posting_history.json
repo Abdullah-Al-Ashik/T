@@ -598,6 +598,14 @@
       "published_at": "2026-12-08T05:17:16.636337+00:00",
       "status": "published",
       "video_id": "ff913ac2bc5863d006e287c186d1e2cdbcfac0c7d3cd8c82dc2db831dfeda841"
+    },
+    "2026-12-01-slot-2": {
+      "claimed_at": "2026-12-08T11:04:00.573641+00:00",
+      "filename": "Lausanne.mp4",
+      "publication_id": "18122321210007700",
+      "published_at": "2026-12-08T11:04:37.958756+00:00",
+      "status": "published",
+      "video_id": "13846914a272c436f5fcc1b31126c648723acd2eae3de1e994549efc48e97322"
     }
   },
   "system": {
@@ -666,6 +674,27 @@
       "scheduled_slot": "2026-11-24-slot-1",
       "status": "completed",
       "video_id": "0bbb01202beb01b260e53c2de219c925725564ee64876f409a2e0f11ed9b9948"
+    },
+    "13846914a272c436f5fcc1b31126c648723acd2eae3de1e994549efc48e97322": {
+      "attempts": 1,
+      "caption": "Strolling along this scenic waterfront path lined with blooming planters and historic European architecture under a bright blue sky. #waterfront #travel #architecture #scenic #europe",
+      "caption_generation_succeeded": true,
+      "container_id": "18148086802611986",
+      "filename": "Lausanne.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-08T11:04:00.573641+00:00",
+      "last_error": null,
+      "publication_id": "18122321210007700",
+      "published_at": "2026-12-08T11:04:37.958756+00:00",
+      "scheduled_at": "2026-12-01T14:30:00-05:00",
+      "scheduled_slot": "2026-12-01-slot-2",
+      "status": "completed",
+      "video_id": "13846914a272c436f5fcc1b31126c648723acd2eae3de1e994549efc48e97322"
     },
     "168dc3b642f692b9668e04a7e74c84af3410a5295ce60843096f16635da5cbdd": {
       "attempts": 1,
