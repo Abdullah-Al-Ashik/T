@@ -590,6 +590,14 @@
       "published_at": "2026-12-07T02:49:54.384173+00:00",
       "status": "published",
       "video_id": "5d7e247bab59ac4b820d0a890569e0cf5788eb2f441b1a121e8a9ca9e3a2bef7"
+    },
+    "2026-12-01-slot-1": {
+      "claimed_at": "2026-12-08T05:16:27.610528+00:00",
+      "filename": "LakeThun.mp4",
+      "publication_id": "18214939339365820",
+      "published_at": "2026-12-08T05:17:16.636337+00:00",
+      "status": "published",
+      "video_id": "ff913ac2bc5863d006e287c186d1e2cdbcfac0c7d3cd8c82dc2db831dfeda841"
     }
   },
   "system": {
@@ -2125,6 +2133,27 @@
       "scheduled_slot": "2026-11-23-slot-2",
       "status": "completed",
       "video_id": "f9fe3e5a0fadd9b863a0aaedc4aef01dfb19c5fb2979ddfea407a0ca93d6f5e1"
+    },
+    "ff913ac2bc5863d006e287c186d1e2cdbcfac0c7d3cd8c82dc2db831dfeda841": {
+      "attempts": 1,
+      "caption": "Lost in the peaceful rhythm of this rushing alpine stream beneath a towering waterfall. #waterfall #nature #alps #river #scenery",
+      "caption_generation_succeeded": true,
+      "container_id": "18148064983611986",
+      "filename": "LakeThun.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-08T05:16:27.610528+00:00",
+      "last_error": null,
+      "publication_id": "18214939339365820",
+      "published_at": "2026-12-08T05:17:16.636337+00:00",
+      "scheduled_at": "2026-12-01T09:00:00-05:00",
+      "scheduled_slot": "2026-12-01-slot-1",
+      "status": "completed",
+      "video_id": "ff913ac2bc5863d006e287c186d1e2cdbcfac0c7d3cd8c82dc2db831dfeda841"
     },
     "ffa3bd51b4c84b4bd34ea72c98d7ff4a238a974702c1239090851a3f7a139825": {
       "attempts": 1,
