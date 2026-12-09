@@ -614,6 +614,14 @@
       "published_at": "2026-12-09T00:37:06.115652+00:00",
       "status": "published",
       "video_id": "649d39e0faba6a1a97d2570e936d5f1a86529f41b076213490541ac4a4909e2e"
+    },
+    "2026-12-02-slot-2": {
+      "claimed_at": "2026-12-09T04:15:40.289723+00:00",
+      "filename": "Locarno.mp4",
+      "publication_id": "17876584308646314",
+      "published_at": "2026-12-09T04:16:14.591234+00:00",
+      "status": "published",
+      "video_id": "53104f204dab1d8d0b275ed3f4630f4b93f8643e37a204699a7ad680996f1f42"
     }
   },
   "system": {
@@ -1018,6 +1026,27 @@
       "scheduled_slot": "2026-11-23-slot-1",
       "status": "completed",
       "video_id": "4e3d7791cab4a7977c090af1e136420f85e3fc94241febfe3c7c0bf3e963815e"
+    },
+    "53104f204dab1d8d0b275ed3f4630f4b93f8643e37a204699a7ad680996f1f42": {
+      "attempts": 1,
+      "caption": "A peaceful Alpine landscape featuring a charming house nestled on a green hillside under a dramatic cloudy sky. #alpine #landscape #nature #mountains #countryside",
+      "caption_generation_succeeded": true,
+      "container_id": "18148162171611986",
+      "filename": "Locarno.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-09T04:15:40.289723+00:00",
+      "last_error": null,
+      "publication_id": "17876584308646314",
+      "published_at": "2026-12-09T04:16:14.591234+00:00",
+      "scheduled_at": "2026-12-02T18:30:00-05:00",
+      "scheduled_slot": "2026-12-02-slot-2",
+      "status": "completed",
+      "video_id": "53104f204dab1d8d0b275ed3f4630f4b93f8643e37a204699a7ad680996f1f42"
     },
     "556654d4d9afd04762b5a8a7caf90bfbee93562fc7eb6d55013a59dcfa4a2cdc": {
       "attempts": 1,
