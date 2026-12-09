@@ -606,6 +606,14 @@
       "published_at": "2026-12-08T11:04:37.958756+00:00",
       "status": "published",
       "video_id": "13846914a272c436f5fcc1b31126c648723acd2eae3de1e994549efc48e97322"
+    },
+    "2026-12-02-slot-1": {
+      "claimed_at": "2026-12-09T00:36:25.477677+00:00",
+      "filename": "Lenzerheide.mp4",
+      "publication_id": "18092763572290782",
+      "published_at": "2026-12-09T00:37:06.115652+00:00",
+      "status": "published",
+      "video_id": "649d39e0faba6a1a97d2570e936d5f1a86529f41b076213490541ac4a4909e2e"
     }
   },
   "system": {
@@ -1178,6 +1186,27 @@
       "scheduled_slot": "2026-11-15-slot-2",
       "status": "completed",
       "video_id": "6231431d3e20378752991da302d6ee132f007786dc5714427cbf639de29ea56f"
+    },
+    "649d39e0faba6a1a97d2570e936d5f1a86529f41b076213490541ac4a4909e2e": {
+      "attempts": 1,
+      "caption": "A breathtaking sunrise over the towering alpine peaks illuminates this quiet village road. #alps #sunrise #mountains #switzerland #nature",
+      "caption_generation_succeeded": true,
+      "container_id": "18148146835611986",
+      "filename": "Lenzerheide.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-09T00:36:25.477677+00:00",
+      "last_error": null,
+      "publication_id": "18092763572290782",
+      "published_at": "2026-12-09T00:37:06.115652+00:00",
+      "scheduled_at": "2026-12-02T08:00:00-05:00",
+      "scheduled_slot": "2026-12-02-slot-1",
+      "status": "completed",
+      "video_id": "649d39e0faba6a1a97d2570e936d5f1a86529f41b076213490541ac4a4909e2e"
     },
     "64a1bdebcfe60a2a572306c0481fdb5dff56e0273c5ee139d49ac6d8c55e43eb": {
       "attempts": 1,
