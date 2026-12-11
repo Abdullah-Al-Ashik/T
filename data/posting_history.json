@@ -630,6 +630,14 @@
       "published_at": "2026-12-10T03:49:47.011859+00:00",
       "status": "published",
       "video_id": "a8a37aa7cc937ff52653a1a3366710dae41a0624bc17b5e8bfa9f3f2774f8111"
+    },
+    "2026-12-03-slot-2": {
+      "claimed_at": "2026-12-11T07:52:41.914696+00:00",
+      "filename": "Lugano.mp4",
+      "publication_id": "17983655685151265",
+      "published_at": "2026-12-11T07:53:21.277885+00:00",
+      "status": "published",
+      "video_id": "2a110b6746d00fdb92fde4dadea9012e27ac5148a0198ebdf3e69a74f08c0985"
     }
   },
   "system": {
@@ -824,6 +832,27 @@
       "scheduled_slot": "2026-11-21-slot-2",
       "status": "completed",
       "video_id": "274f60b6398feb2bf0e4ac06a146aff2b1be64e82b5d277aa45531c361dbfb3b"
+    },
+    "2a110b6746d00fdb92fde4dadea9012e27ac5148a0198ebdf3e69a74f08c0985": {
+      "attempts": 1,
+      "caption": "",
+      "caption_generation_succeeded": false,
+      "container_id": "18148369762611986",
+      "filename": "Lugano.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-11T07:52:41.914696+00:00",
+      "last_error": null,
+      "publication_id": "17983655685151265",
+      "published_at": "2026-12-11T07:53:21.277885+00:00",
+      "scheduled_at": "2026-12-03T15:30:00-05:00",
+      "scheduled_slot": "2026-12-03-slot-2",
+      "status": "completed",
+      "video_id": "2a110b6746d00fdb92fde4dadea9012e27ac5148a0198ebdf3e69a74f08c0985"
     },
     "2b8ec9c2844dbd5fe28006acbfc169ce5b6fb6545a7afcc71db1cdca0bbcbc31": {
       "attempts": 1,
