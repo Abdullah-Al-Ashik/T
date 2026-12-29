@@ -686,6 +686,14 @@
       "published_at": "2026-12-29T07:30:02.163211+00:00",
       "status": "published",
       "video_id": "2ee2a20e3921e7a227a38663b844a21bed3d14735d13f78e3e4a6ae3dd589ba1"
+    },
+    "2026-12-07-slot-1": {
+      "claimed_at": "2026-12-29T21:07:39.908343+00:00",
+      "filename": "pinterest_e1_AfqPShybpM2CxJGCpdwfSQfme_9b1zCk1f7kHo-lcs6G7uX-GjB-_5447295913026444443.mp4",
+      "publication_id": "18136303888693561",
+      "published_at": "2026-12-29T21:08:20.140132+00:00",
+      "status": "published",
+      "video_id": "c8e29bfcd645a00eecb43b658e25b9913fba2ed67515e9579d07b6ca82e4e495"
     }
   },
   "system": {
@@ -2138,6 +2146,27 @@
       "scheduled_slot": "2026-10-25-slot-1",
       "status": "completed",
       "video_id": "c7b226b1e0c66c1411c6d96bfe1f1c2d1268dcc60551f28059e7745815282999"
+    },
+    "c8e29bfcd645a00eecb43b658e25b9913fba2ed67515e9579d07b6ca82e4e495": {
+      "attempts": 1,
+      "caption": "",
+      "caption_generation_succeeded": false,
+      "container_id": "18150237694611986",
+      "filename": "pinterest_e1_AfqPShybpM2CxJGCpdwfSQfme_9b1zCk1f7kHo-lcs6G7uX-GjB-_5447295913026444443.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-29T21:07:39.908343+00:00",
+      "last_error": null,
+      "publication_id": "18136303888693561",
+      "published_at": "2026-12-29T21:08:20.140132+00:00",
+      "scheduled_at": "2026-12-07T11:30:00-05:00",
+      "scheduled_slot": "2026-12-07-slot-1",
+      "status": "completed",
+      "video_id": "c8e29bfcd645a00eecb43b658e25b9913fba2ed67515e9579d07b6ca82e4e495"
     },
     "c9a58523a7932918b49eff34f688c2bd1e6ca60a3802968e308ac1a96305aad6": {
       "attempts": 1,
