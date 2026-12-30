@@ -694,6 +694,14 @@
       "published_at": "2026-12-29T21:08:20.140132+00:00",
       "status": "published",
       "video_id": "c8e29bfcd645a00eecb43b658e25b9913fba2ed67515e9579d07b6ca82e4e495"
+    },
+    "2026-12-07-slot-2": {
+      "claimed_at": "2026-12-30T00:55:33.150869+00:00",
+      "filename": "pinterest_e1_AfqPShyc3hGfZHV63WpHGO1l4S4i4fjOs91ZCM9Jtw4e90gAbnIE.mp4",
+      "publication_id": "18150225307517052",
+      "published_at": "2026-12-30T00:56:07.303187+00:00",
+      "status": "published",
+      "video_id": "82e7edf7c510befd8033a46b993e5c8787e1e3dadeb34549bedbd8d7f657866b"
     }
   },
   "system": {
@@ -1602,6 +1610,27 @@
       "scheduled_slot": "2026-10-30-slot-2",
       "status": "completed",
       "video_id": "82aaebed82c348407459efb665ccea58d9ad6bd2fe7a7336c1b9e19668f3f276"
+    },
+    "82e7edf7c510befd8033a46b993e5c8787e1e3dadeb34549bedbd8d7f657866b": {
+      "attempts": 1,
+      "caption": "A scenic train ride through the breathtaking green valleys and majestic mountains of Switzerland. #Switzerland #Travel #Mountains #TrainJourney #Nature",
+      "caption_generation_succeeded": true,
+      "container_id": "18150247543611986",
+      "filename": "pinterest_e1_AfqPShyc3hGfZHV63WpHGO1l4S4i4fjOs91ZCM9Jtw4e90gAbnIE.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-30T00:55:33.150869+00:00",
+      "last_error": null,
+      "publication_id": "18150225307517052",
+      "published_at": "2026-12-30T00:56:07.303187+00:00",
+      "scheduled_at": "2026-12-07T19:30:00-05:00",
+      "scheduled_slot": "2026-12-07-slot-2",
+      "status": "completed",
+      "video_id": "82e7edf7c510befd8033a46b993e5c8787e1e3dadeb34549bedbd8d7f657866b"
     },
     "85c8ec88fd59f5952e925eae323c27f9cd2fa842a8a74b749a2eca045a94db19": {
       "attempts": 1,
