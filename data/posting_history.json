@@ -702,6 +702,14 @@
       "published_at": "2026-12-30T00:56:07.303187+00:00",
       "status": "published",
       "video_id": "82e7edf7c510befd8033a46b993e5c8787e1e3dadeb34549bedbd8d7f657866b"
+    },
+    "2026-12-08-slot-1": {
+      "claimed_at": "2026-12-31T03:48:14.864633+00:00",
+      "filename": "pinterest_e1_AfqPShyDEzkEoUr59UVW3Cvi_VA9pK_0WEyiRRSN8of6iR5xIhTdVw_5506201137778332188.mp4",
+      "publication_id": "17999836062081906",
+      "published_at": "2026-12-31T03:48:53.906569+00:00",
+      "status": "published",
+      "video_id": "0d453406ee571cf292524bb3390a44d43f48599383599dd3f2f9158745c4cc09"
     }
   },
   "system": {
@@ -791,6 +799,27 @@
       "scheduled_slot": "2026-11-24-slot-1",
       "status": "completed",
       "video_id": "0bbb01202beb01b260e53c2de219c925725564ee64876f409a2e0f11ed9b9948"
+    },
+    "0d453406ee571cf292524bb3390a44d43f48599383599dd3f2f9158745c4cc09": {
+      "attempts": 1,
+      "caption": "Breathtaking views from the mountain peaks over crystal-clear waters and lush green valleys. Where would you rather be right now? #nature #mountains #landscape #travel",
+      "caption_generation_succeeded": true,
+      "container_id": "18150356854611986",
+      "filename": "pinterest_e1_AfqPShyDEzkEoUr59UVW3Cvi_VA9pK_0WEyiRRSN8of6iR5xIhTdVw_5506201137778332188.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-31T03:48:14.864633+00:00",
+      "last_error": null,
+      "publication_id": "17999836062081906",
+      "published_at": "2026-12-31T03:48:53.906569+00:00",
+      "scheduled_at": "2026-12-08T09:00:00-05:00",
+      "scheduled_slot": "2026-12-08-slot-1",
+      "status": "completed",
+      "video_id": "0d453406ee571cf292524bb3390a44d43f48599383599dd3f2f9158745c4cc09"
     },
     "13846914a272c436f5fcc1b31126c648723acd2eae3de1e994549efc48e97322": {
       "attempts": 1,
