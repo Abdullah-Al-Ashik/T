@@ -710,6 +710,14 @@
       "published_at": "2026-12-31T03:48:53.906569+00:00",
       "status": "published",
       "video_id": "0d453406ee571cf292524bb3390a44d43f48599383599dd3f2f9158745c4cc09"
+    },
+    "2026-12-08-slot-2": {
+      "claimed_at": "2026-12-31T21:39:46.924252+00:00",
+      "filename": "pinterest_e1_AfqPShyDjMHoufvLEGYkIQHZ6pOiQimfo-dCYhAbnt1j6ch9hE-2tg.mp4",
+      "publication_id": "18156605134558629",
+      "published_at": "2026-12-31T21:40:21.769218+00:00",
+      "status": "published",
+      "video_id": "59f659b6449c45f02f4e838410669e592dcdb3d0e760253090b093a9cec90eda"
     }
   },
   "system": {
@@ -1324,6 +1332,27 @@
       "scheduled_slot": "2026-12-05-slot-1",
       "status": "completed",
       "video_id": "58746a1eeda5effbfa13d919ac046247cf9f003fd5b8c324f4d19bb92e9e9f86"
+    },
+    "59f659b6449c45f02f4e838410669e592dcdb3d0e760253090b093a9cec90eda": {
+      "attempts": 1,
+      "caption": "Chasing curves and catching views. Have you ever seen water this vibrant blue? #switzerland #alps #roadtrip #nature #travel",
+      "caption_generation_succeeded": true,
+      "container_id": "18150451408611986",
+      "filename": "pinterest_e1_AfqPShyDjMHoufvLEGYkIQHZ6pOiQimfo-dCYhAbnt1j6ch9hE-2tg.mp4",
+      "frame_timestamps": [
+        0.0,
+        1.67,
+        3.33,
+        5.0
+      ],
+      "last_attempt_at": "2026-12-31T21:39:46.924252+00:00",
+      "last_error": null,
+      "publication_id": "18156605134558629",
+      "published_at": "2026-12-31T21:40:21.769218+00:00",
+      "scheduled_at": "2026-12-08T14:30:00-05:00",
+      "scheduled_slot": "2026-12-08-slot-2",
+      "status": "completed",
+      "video_id": "59f659b6449c45f02f4e838410669e592dcdb3d0e760253090b093a9cec90eda"
     },
     "5a1fc36406d5b63a072d960292db893c42ac3a37bf5c88b15563176c9445a0fe": {
       "attempts": 1,
